@@ -45,7 +45,6 @@ export default function HomeFaq() {
           >
             <div className="hfaq-card-head">
               <h3 className="hfaq-card-title">{cat.label}</h3>
-              <span className="hfaq-card-count">{cat.items.length} questions</span>
             </div>
 
             <ul className="hfaq-list">
